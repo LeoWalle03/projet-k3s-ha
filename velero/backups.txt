@@ -1,0 +1,2 @@
+NAME                STATUS      ERRORS   WARNINGS   CREATED                          EXPIRES   STORAGE LOCATION   QUEUE POSITION   SELECTOR
+backup-projet-app   Completed   0        0          2026-07-12 18:35:47 +0200 CEST   17d       default                             <none>

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  creationTimestamp: "2026-07-11T21:56:22Z"
+  labels:
+    kubernetes.io/metadata.name: headlamp
+    name: headlamp
+  name: headlamp
+  resourceVersion: "3830"
+  uid: c25a7b89-c67d-448d-8b11-566a20a4de2d
+spec:
+  finalizers:
+  - kubernetes
+status:
+  phase: Active

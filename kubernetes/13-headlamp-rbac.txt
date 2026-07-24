@@ -1,0 +1,46 @@
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: ClusterRoleBinding
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"ClusterRoleBinding","metadata":{"annotations":{},"name":"headlamp-admin"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"ClusterRole","name":"cluster-admin"},"subjects":[{"kind":"ServiceAccount","name":"headlamp-admin","namespace":"headlamp"}]}
+      meta.helm.sh/release-name: headlamp
+      meta.helm.sh/release-namespace: headlamp
+    creationTimestamp: "2026-07-11T21:56:22Z"
+    labels:
+      app.kubernetes.io/instance: headlamp
+      app.kubernetes.io/managed-by: Helm
+      app.kubernetes.io/name: headlamp
+      app.kubernetes.io/version: 0.43.0
+      helm.sh/chart: headlamp-0.43.0
+    name: headlamp-admin
+    resourceVersion: "3889"
+    uid: 62fcd35b-4620-45d4-b8f8-2b8ec94ecf20
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: ClusterRole
+    name: cluster-admin
+  subjects:
+  - kind: ServiceAccount
+    name: headlamp-admin
+    namespace: headlamp
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: ClusterRoleBinding
+  metadata:
+    annotations:
+      objectset.rio.cattle.io/applied: H4sIAAAAAAAA/4yRz0+7QBDF/5Vv5gx8pUhoSTxoD5p4q4kX42FYhjKy7JLdAaNN/3cDbbUmtnrcH+8zb97bAHb8SM6zNZCDK1BF2EttHb+jsDVRM/cR2/9DDAE0bErIYal7L+RWVtMNm5LNGgJoSbBEQcg3gMZYmeR+PNrihZR4ksixjRSKaBqZPMJq0m2orBFntSYXqhqdhI7W7MVNDAhOEuyrIReuh2YPOnoa4uDfPZvy6o50uxyhv3IMtgQ5iEOquPnTd9+hGjVNX1Do37xQC9sANBakz+5eo68hB3VRLTLCDGcpJSWpLF6kmcowmV3GmMyrhNIKKa1G6N7eFNjRvPDgdxuAs5pWVE0ddHzrbN+da/XHSuFzktpdhli2bEa873fbQP60OSgfyA2s6Fop2xuB7za/ojwZ1vP2IwAA//+ths3rhAIAAA
+      objectset.rio.cattle.io/id: helm-controller-chart-registration
+      objectset.rio.cattle.io/owner-gvk: helm.cattle.io/v1, Kind=HelmChart
+      objectset.rio.cattle.io/owner-name: traefik
+      objectset.rio.cattle.io/owner-namespace: kube-system
+    creationTimestamp: "2026-07-11T20:31:04Z"
+    labels:
+      objectset.rio.cattle.io/hash: c0f97ea7a25e3dec71957c7a3241a38f3e5fae5f
+    name: helm-kube-system-traefik
+    resourceVersion: "473"
+    uid: 917046ab-9163-4fd1-aa4b-70b6a7df1aac
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: ClusterRole
+    name: cluster-admin
+  subjects:

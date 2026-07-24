@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  creationTimestamp: "2026-07-12T16:42:10Z"
+  labels:
+    kubernetes.io/metadata.name: projet-app
+  name: projet-app
+  resourceVersion: "20815"
+  uid: 8178d21d-0f79-4879-bf5e-c7b879f0464a
+spec:
+  finalizers:
+  - kubernetes
+status:
+  phase: Active
